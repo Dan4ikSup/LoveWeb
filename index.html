@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Dla Ciebie 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Preload images -->
+    <link rel="preload" as="image" href="images/bg.jpg">
+    <link rel="preload" as="image" href="images/cat1.png">
+    <link rel="preload" as="image" href="images/cat2.png">
+    <link rel="preload" as="image" href="images/cat3.png">
+    <link rel="preload" as="image" href="images/cat4.png">
+</head>
+<body>
+    <!-- Background -->
+    <div class="background"></div>
+    <div class="background-overlay"></div>
+
+    <!-- Celebration canvas -->
+    <canvas id="celebration-canvas"></canvas>
+
+    <!-- Slides -->
+    <div class="slide active" id="slide-1" data-slide="1">
+        <div class="slide-content">
+            <div class="cat-wrapper">
+                <img src="images/cat1.png" alt="Cute cat" class="cat-image" draggable="false">
+            </div>
+            <div class="text-card">
+                <p class="main-text">Hejkaaa moja najlepsza dziewczynko🤭</p>
+            </div>
+            <p class="hint-text">Tap to continue 💕</p>
+        </div>
+    </div>
+
+    <div class="slide" id="slide-2" data-slide="2">
+        <div class="slide-content">
+            <div class="cat-wrapper">
+                <img src="images/cat2.png" alt="Cute cats" class="cat-image" draggable="false">
+            </div>
+            <div class="text-card">
+                <p class="main-text">Przypominam ci że jesteś najlepszą i najpiękniejszą dziewczyną😘</p>
+            </div>
+            <p class="hint-text">Tap to continue 💕</p>
+        </div>
+    </div>
+
+    <div class="slide" id="slide-3" data-slide="3">
+        <div class="slide-content">
+            <div class="cat-wrapper">
+                <img src="images/cat3.png" alt="Cute cats cuddling" class="cat-image" draggable="false">
+            </div>
+            <div class="text-card">
+                <p class="main-text">Chciałbym żebyś miała dziś dobry humor, więc życzę ci miłego dnia</p>
+            </div>
+            <p class="hint-text">Tap to continue 💕</p>
+        </div>
+    </div>
+
+    <div class="slide" id="slide-4" data-slide="4">
+        <div class="slide-content">
+            <div class="cat-wrapper">
+                <img src="images/cat4.png" alt="Cat with heart" class="cat-image" draggable="false">
+            </div>
+            <div class="text-card">
+                <p class="main-text">Kocham cię bardzo bardzo bardzooooooooo🤗</p>
+            </div>
+            <p class="hint-text final-hint">Tap for a surprise 💖</p>
+        </div>
+    </div>
+
+    <!-- Final celebration overlay -->
+    <div class="celebration-overlay" id="celebration-overlay">
+        <div class="celebration-message">
+            <p class="celebration-text">Dla Ciebie, kochanie 💖</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
